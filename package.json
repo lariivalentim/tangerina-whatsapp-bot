@@ -1,0 +1,13 @@
+{
+  "name": "tangerina-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Robô de reservas no WhatsApp para o Tangerina Gastro Bar",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "simular": "node --disable-warning=ExperimentalWarning scripts/simulate.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  }
+}
